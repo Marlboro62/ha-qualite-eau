@@ -2,7 +2,7 @@
 from datetime import timedelta
 
 DOMAIN = "orobnat"
-VERSION = "1.3.2"
+VERSION = "1.3.3"
 
 CONF_REGION = "region"
 CONF_DEPARTEMENT = "departement"
@@ -21,6 +21,9 @@ MA_COMMUNE_MAX_AGE_DAYS = 730
 # Les bulletins sont publiés tous les quelques jours ou semaines :
 # inutile d'interroger le site plus souvent.
 UPDATE_INTERVAL = timedelta(hours=12)
+# Après un échec (site injoignable un moment), nouvel essai plus tôt : sans lui, les capteurs restaient
+# indisponibles jusqu'à la mise à jour suivante, 12 heures plus tard.
+RETRY_INTERVAL = timedelta(minutes=30)
 
 ATTRIBUTION = "Données : ministère de la Santé / ARS (orobnat.sante.gouv.fr)"
 

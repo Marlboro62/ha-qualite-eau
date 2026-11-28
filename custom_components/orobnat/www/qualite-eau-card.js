@@ -9,7 +9,7 @@
  *   conclusions: true
  *   replier: true      # résultats d'analyses repliés, à déplier d'un clic
  */
-const CARD_VERSION = "1.3.2";
+const CARD_VERSION = "1.3.3";
 
 const num = (s) => {
   const m = String(s ?? "").match(/-?\d+(?:[.,]\d+)?/);

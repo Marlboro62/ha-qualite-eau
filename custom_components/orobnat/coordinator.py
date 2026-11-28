@@ -25,6 +25,7 @@ from .const import (
     MA_COMMUNE_MAX_AGE_DAYS,
     MA_COMMUNE_MAX_BULLETINS,
     REGION_TZ,
+    RETRY_INTERVAL,
     UPDATE_INTERVAL,
 )
 
@@ -83,8 +84,10 @@ class OrobnatCoordinator(DataUpdateCoordinator[dict[str, Any]]):
         try:
             bulletin = await self.hass.async_add_executor_job(self._fetch)
         except OrobnatError as err:
+            self.update_interval = RETRY_INTERVAL
             raise UpdateFailed(f"Orobnat : {err}") from err
 
+        self.update_interval = UPDATE_INTERVAL  # site joint : retour au rythme normal
         if not bulletin.analyses and not bulletin.infos:
             raise UpdateFailed("Aucun bulletin publié pour ce réseau")
 
