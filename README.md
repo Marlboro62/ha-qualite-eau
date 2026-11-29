@@ -28,8 +28,15 @@
 
 # <img src="custom_components/orobnat/brand/icon.png" alt="" height="40" align="top"> Qualité de l'eau potable (Orobnat) pour Home Assistant
 
-[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Release](https://img.shields.io/github/v/release/Marlboro62/ha-qualite-eau)](https://github.com/Marlboro62/ha-qualite-eau/releases)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
+[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Licence](https://img.shields.io/github/license/Marlboro62/ha-qualite-eau)](LICENSE)
+[![Home Assistant 2024.8+](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-41BDF5.svg)](https://www.home-assistant.io/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Marlboro62/ha-qualite-eau/validate.yml?branch=main&label=CI)](https://github.com/Marlboro62/ha-qualite-eau/actions/workflows/validate.yml)
+[![Activité des commits](https://img.shields.io/github/commit-activity/y/Marlboro62/ha-qualite-eau)](https://github.com/Marlboro62/ha-qualite-eau/commits/main)
+[![Forum HACF](https://img.shields.io/badge/forum-HACF-green.svg)](https://forum.hacf.fr/t/84944)
 
 Suivez la qualité de l'eau du robinet de votre commune, avec les **derniers résultats du contrôle sanitaire** publiés par les ARS sur [orobnat.sante.gouv.fr](https://orobnat.sante.gouv.fr) : nitrates, chlore, pH, dureté, bactéries, conformité…
 
