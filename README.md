@@ -178,3 +178,7 @@ Si le site change de présentation, l'intégration peut cesser de fonctionner : 
 ## Source des données
 
 Ministère de la Santé et de la Prévention, Agences régionales de santé : résultats du contrôle sanitaire des eaux destinées à la consommation humaine. Cette intégration n'est pas affiliée au ministère.
+
+## Licence
+
+[MIT](LICENSE) © 2026 Marlboro62
