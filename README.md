@@ -181,4 +181,4 @@ Ministère de la Santé et de la Prévention, Agences régionales de santé : r�
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Marlboro62
+[AGPL-3.0](LICENSE) © 2026 Marlboro62
