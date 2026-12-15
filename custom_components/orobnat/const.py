@@ -2,7 +2,7 @@
 from datetime import timedelta
 
 DOMAIN = "orobnat"
-VERSION = "1.3.3"
+VERSION = "1.3.4"
 
 CONF_REGION = "region"
 CONF_DEPARTEMENT = "departement"
