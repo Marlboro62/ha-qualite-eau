@@ -29,7 +29,6 @@
 # <img src="custom_components/orobnat/brand/icon.png" alt="" height="40" align="top"> Qualité de l'eau potable (Orobnat) pour Home Assistant
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/ha-qualite-eau)](https://github.com/Marlboro62/ha-qualite-eau/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/ha-qualite-eau)](LICENSE)
 [![Home Assistant 2024.8+](https://img.shields.io/badge/Home%20Assistant-2024.8%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -61,11 +60,11 @@ Merci à **[Cede69](https://forum.hacf.fr/u/cede69)** pour l'idée de départ : 
 
 ## Installation
 
-### Avec la Marketplace (ou HACS avant Home Assistant 2026.11)
+### Avec le Marketplace
 
 [![Ouvrir dans Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Marlboro62&repository=ha-qualite-eau&category=integration)
 
-1. Ouvrez **Paramètres → Marketplace** (ou HACS avant la 2026.11), ou utilisez le bouton ci-dessus.
+1. Ouvrez **Paramètres → Marketplace** (appelé HACS avant la version 2026.11), ou utilisez le bouton ci-dessus.
 2. Cherchez **Qualité de l'eau (Orobnat)**, installez-la, puis **redémarrez Home Assistant**.
 
 ### Manuelle
